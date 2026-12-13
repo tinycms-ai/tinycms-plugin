@@ -41,7 +41,7 @@ The tool list follows the site and its plan: Social tools need Pro, and the styl
 Use `send_feedback` to tell the tinycms team about a bug, a limit, a wish, a design change or praise. Something wrong with the site's own content goes to the site's Inbox with `report_issue` instead.
 
 1. Write the exact text you will send: `summary` (one line), `details` (what happened, what would help), `kind` and `priority` (high: security, data loss, site down or they cannot publish; medium: wrong behaviour or a blocked workflow; low: polish or a nice-to-have).
-2. Show it to the person and ask whether to send it. Call only after they agree, with `personAgreed: true`. No secrets or private details.
+2. Show it to the person and ask whether to send it. Call only after they agree, with `personAgreed: true`. Nothing private or sensitive.
 3. If a result carries a `checkIn`, ask that one question once. If they do not want to be asked again, send `stopAsking: true`.
 
 ## Still stuck

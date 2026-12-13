@@ -11,20 +11,11 @@ tinycms is also the gate between Claude and the public internet. Whatever Claude
 - A tinycms account. If you don't have one, connecting makes a free one: enter your email and the 6-digit code tinycms sends. More at https://www.tinycms.ai.
 - A Claude plan that supports plugins and connectors.
 
-## Install
+## Getting started
 
-1. Add the **tinycms** plugin from the Claude directory, or from **Customize › Plugins**.
-2. On the plugin's **Connectors** tab, connect **tinycms**. A window opens: enter your email and the code tinycms sends, then pick the site this chat works on. A new account starts with one site for Claude to set up.
-3. Start a new chat and ask for something. For example: "Write a page about our opening hours and show me a preview."
+Once you have added the plugin, open its **Connectors** tab and connect **tinycms**. A window opens: enter your email and the code tinycms sends, then pick the site this chat works on. A new account starts with one site for Claude to set up.
 
-In Claude Code, add the marketplace, then install the plugin:
-
-```
-/plugin marketplace add tinycms-ai/tinycms-plugin
-/plugin install tinycms@tinycms
-```
-
-Or run `claude --plugin-dir ./tinycms-plugin` from the folder that holds this one to try a working copy. The skills appear as `/tinycms:working-with-tinycms`, `/tinycms:social-posts`, `/tinycms:site-and-pages` and `/tinycms:troubleshooting`.
+Then start a new chat and ask for something. For example: "Write a page about our opening hours and show me a preview."
 
 Each connection is bound to one site. To work on another site, add another connection and pick that site when you sign in.
 
@@ -57,4 +48,4 @@ Help centre: https://tinycms-help.tinycms.ai. Problems with the plugin itself: o
 
 ## License
 
-MIT. See LICENSE.
+MIT.
