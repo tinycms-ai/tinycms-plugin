@@ -16,7 +16,7 @@ Social is part of the tinycms Pro plan. If `list_social_accounts` and `create_so
 
 ## Links
 
-- Link to the article's live address on the site: the site's host from `get_site` plus the article's path from `get_article`. Never link to a source feed, a preview URL or a draft.
+- Link to the article's live address on the site: the site's host from `get_site` plus the article's path from `get_article`. Never link to a source feed, a preview link or a draft.
 - If the article is not published yet, schedule the post for after it goes live.
 - Ask whether the post should carry a link at all. An image post without a link is fine when the person only wants to share a thought.
 

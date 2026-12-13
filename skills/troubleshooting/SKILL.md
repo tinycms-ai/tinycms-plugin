@@ -15,7 +15,7 @@ The site's owner set this agent to ask before that kind of change. Approval happ
 4. "Waiting for approval" means the request is still open. Send the link again if needed and wait.
 5. If the person declined with a note, change the plan to match what they asked before asking again.
 
-For publishing and scheduling under "Ask first", the chat is never enough: say the work is ready, send the preview URL and the `approvalUrl` that `get_article`, `get_page`, `get_forms` or `get_site` returns, and let the person publish it in tinycms.
+For publishing and scheduling under "Ask first", the chat is never enough: say the work is ready, send the preview link and the `approvalUrl` that `get_article`, `get_page`, `get_forms` or `get_site` returns, and let the person publish it in tinycms.
 
 ## The call answers "Not allowed"
 
@@ -46,4 +46,4 @@ Use `send_feedback` to tell the tinycms team about a bug, a limit, a wish, a des
 
 ## Still stuck
 
-Say plainly what you did, what was refused, and what the person can do in the app. The help centre is at https://tinycms-help.tinycms.ai.
+Say plainly what you did, what was refused, and what the person can do in the app.

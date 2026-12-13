@@ -1,7 +1,7 @@
 {
   "name": "tinycms",
   "description": "The tinycms plugin: have Claude design, write and run a website that tinycms hosts, and your social media, from a conversation.",
-  "owner": { "name": "tinycms", "url": "https://www.tinycms.ai" },
+  "owner": { "name": "tinycms" },
   "plugins": [
     {
       "name": "tinycms",
