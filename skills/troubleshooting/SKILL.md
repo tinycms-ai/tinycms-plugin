@@ -24,7 +24,7 @@ This agent may not do that on this site. Tell the person where to change it: the
 ## Publish or schedule is refused
 
 - **Hash mismatch:** the content changed after the person said yes. Read it again, show the new version with its `workingHash`, and ask again.
-- **Approval too old or missing:** `approvedAt` must be within the last 24 hours and must describe a yes given in this chat for this version. Ask again.
+- **Approval too old or missing:** `approvedAt` must be within the last 24 hours and must describe a yes given in this chat for this version. Ask again. If this connection is set to publish without asking, send only `contentHash` instead; for the site document or the home page it also needs **Change the site itself** on that setting.
 - **Blocking findings:** run `run_preflight` and `run_copy_edit`, fix every blocking finding, and run again. Only pass `override` with a reason when the person has explicitly agreed to publish despite them. Held findings cannot be overridden from here: an owner or admin decides in the app.
 - **Copy edit required:** the last create or update needs `copyEdit: true`, or run `run_copy_edit` on that exact version.
 

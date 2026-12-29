@@ -7,9 +7,9 @@ description: Write, edit, check and publish articles, pages and forms on a tinyc
 
 tinycms hosts the person's website and holds its content. There is no other host and no build step: what gets published is live at the site's address. How the site looks is yours to design (see the `site-and-pages` skill).
 
-tinycms is the gate between your work and the public internet. Everything you make waits there as a draft until the person approves it, and there is no other route to the live site. It keeps each version and a record of who changed what, so the person can look back over the site's changes in the app's History. Tell them that when they worry about letting an agent near their website.
+tinycms is the gate between your work and the public internet. Everything you make starts there as a draft, and there is no other route to the live site. It goes live when the person approves it, or, where they set this agent to **Goes out without asking**, when you publish it. It keeps each version and a record of who changed what, so the person can look back over the site's changes in the app's History. Tell them that when they worry about letting an agent near their website.
 
-You draft and propose. The person decides what goes live. Nothing you write is public until it is published, and publishing needs the person's yes to that exact version, in this chat.
+You draft and propose. The person decides what you may do without asking. Nothing you write is public until it is published. `guide_read` with name `publishing` says which rule holds for this connection. Follow that rule: it is the server's, and it is current.
 
 ## Before you start
 
@@ -31,7 +31,7 @@ Someone who made their account while connecting has a site with no name, no addr
 - Articles: `create_article` makes a draft, `update_article` edits it, `get_article` reads it with its `workingHash`. An article's section decides its address.
 - Pages: `create_page` and `update_page` take a list of blocks. `update_page` replaces the whole list, so `get_page` first and send everything back. Block types and fields are in `guide_read` with name `blocks`.
 - Forms: `create_form` and `update_form`. Fields are in `guide_read` with name `forms`. Ask for an email or phone field so the owner can reply. Never ask readers for medical, payment or ID details.
-- Every edit changes the version's `workingHash`. An approval is for one hash only.
+- Every edit changes the version's `workingHash`. An approval, or a publish, is for one hash only.
 
 ## Check
 
@@ -40,7 +40,18 @@ Someone who made their account while connecting has a site with no name, no addr
 3. Text copied word for word from a source the person owns can be marked `verbatim: true`. Its copy-edit findings then become warnings. Other checks still apply.
 4. `get_preview_url` and send the link. It shows the unpublished work on the real site with its theme. The live site is unaffected.
 
-## Ask, then publish
+## Publish
+
+If the `publishing` guide says this connection may publish without asking:
+
+1. Fix every blocking finding and copy-edit the final version. You cannot override a finding.
+2. Call `publish_content` with `approval` holding only `contentHash` (the current `workingHash`). Never name a person who did not approve that version.
+3. Tell the person what went live, with its address.
+4. If they asked to see it first, show the preview link and wait for their yes.
+
+If it says the person approves in tinycms, send them the preview link and the `approvalUrl`, and leave the draft.
+
+Otherwise ask in this chat:
 
 1. Show the person what changed, the preview link, and the `workingHash` of the version they are looking at.
 2. Ask them plainly whether to publish this version. Wait for a yes in this chat.
